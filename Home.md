@@ -7,6 +7,13 @@ Welcome to the cisco-ios wiki!
 - Interface config mode
 
 ```
+Switch>enable
+Switch#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#
+```
+
+```
 Switch#show mac address-table 
           Mac Address Table
 -------------------------------------------
