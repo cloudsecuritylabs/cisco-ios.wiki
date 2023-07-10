@@ -34,6 +34,15 @@ Switch(config)#hostname secure-switch
 secure-switch(config)#
 ```
 
+# Enable password to access "enable" mode - use secret not the password!
+```
+secure-switch(config)#enable secret student
+secure-switch(config)#enable password student2
+secure-switch#show run
+enable secret 5 $1$mERr$R6OFkgKa9A/EYCuuNq6sH.
+enable password student2
+
+```
 # Create user account
 ```
 secure-switch(config)#username basu password student
