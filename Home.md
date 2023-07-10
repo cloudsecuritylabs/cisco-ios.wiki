@@ -69,3 +69,11 @@ enable password 7 0832585B0D1C0B0340
 username abasu secret 5 $1$mERr$1Q8yBjVbkkltKEdINnMpZ/
 username basu privilege 1 password 7 0832585B0D1C0B03
 ```
+
+# save device config
+```
+secure-switch#copy running-config startup-config 
+Destination filename [startup-config]? 
+Building configuration...
+[OK]
+```
