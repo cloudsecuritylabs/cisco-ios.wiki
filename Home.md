@@ -1,5 +1,11 @@
 Welcome to the cisco-ios wiki!
 
+# Modes
+- User EXEC mode
+- Privilege EXEC mode
+- Global config mode
+- Interface config mode
+
 ```
 Switch#show mac address-table 
           Mac Address Table
