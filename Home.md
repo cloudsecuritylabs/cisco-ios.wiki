@@ -77,3 +77,11 @@ Destination filename [startup-config]?
 Building configuration...
 [OK]
 ```
+
+# Enable authentication on console port
+```
+secure-switch#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+secure-switch(config)#line console 0
+secure-switch(config-line)#login local 
+```
