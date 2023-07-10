@@ -25,3 +25,11 @@ Vlan    Mac Address       Type        Ports
    1    0001.43a9.c89e    DYNAMIC     Fa0/3
    1    0001.97d6.001c    DYNAMIC     Fa0/2
 ```
+
+# Initial device config
+```
+Switch#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#hostname secure-switch
+secure-switch(config)#
+```
