@@ -53,3 +53,8 @@ secure-switch(config)#username abasu secret astudent
 username abasu secret 5 $1$mERr$1Q8yBjVbkkltKEdINnMpZ/
 username basu privilege 1 password 0 student
 ```
+
+# Add a security banner
+```
+secure-switch(config)#banner motd #This is basu property#
+```
