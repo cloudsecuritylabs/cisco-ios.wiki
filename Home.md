@@ -39,3 +39,8 @@ secure-switch(config)#
 secure-switch(config)#username basu password student
 secure-switch(config)#username abasu secret astudent
 ```
+## secret is better. run show run to understand!
+```
+username abasu secret 5 $1$mERr$1Q8yBjVbkkltKEdINnMpZ/
+username basu privilege 1 password 0 student
+```
