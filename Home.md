@@ -85,3 +85,8 @@ Enter configuration commands, one per line.  End with CNTL/Z.
 secure-switch(config)#line console 0
 secure-switch(config-line)#login local 
 ```
+
+# show interface details
+```
+secure-switch#show interfaces fa0/1
+```
