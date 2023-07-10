@@ -58,3 +58,8 @@ username basu privilege 1 password 0 student
 ```
 secure-switch(config)#banner motd #This is basu property#
 ```
+
+# Encrypt passwords
+```
+secure-switch(config)#service password-encryption
+```
