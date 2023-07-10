@@ -62,4 +62,10 @@ secure-switch(config)#banner motd #This is basu property#
 # Encrypt passwords
 ```
 secure-switch(config)#service password-encryption
+
+enable secret 5 $1$mERr$R6OFkgKa9A/EYCuuNq6sH.
+enable password 7 0832585B0D1C0B0340
+!
+username abasu secret 5 $1$mERr$1Q8yBjVbkkltKEdINnMpZ/
+username basu privilege 1 password 7 0832585B0D1C0B03
 ```
