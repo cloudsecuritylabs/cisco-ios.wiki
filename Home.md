@@ -33,3 +33,9 @@ Enter configuration commands, one per line.  End with CNTL/Z.
 Switch(config)#hostname secure-switch
 secure-switch(config)#
 ```
+
+# Create user account
+```
+secure-switch(config)#username basu password student
+secure-switch(config)#username abasu secret astudent
+```
