@@ -1,0 +1,14 @@
+Welcome to the cisco-ios wiki!
+
+```
+Switch#show mac address-table 
+          Mac Address Table
+-------------------------------------------
+
+Vlan    Mac Address       Type        Ports
+----    -----------       --------    -----
+
+   1    0001.4300.1917    DYNAMIC     Fa0/1
+   1    0001.43a9.c89e    DYNAMIC     Fa0/3
+   1    0001.97d6.001c    DYNAMIC     Fa0/2
+```
