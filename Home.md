@@ -90,3 +90,13 @@ secure-switch(config-line)#login local
 ```
 secure-switch#show interfaces fa0/1
 ```
+
+# Backup device config
+```
+copy running config tftp:
+```
+
+# Port Security
+- must be configured from the interface config mode
+- change the mode of the port to "access" mode -> switchport mode access
+- switchport port-security
