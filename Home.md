@@ -100,3 +100,5 @@ copy running config tftp:
 - must be configured from the interface config mode
 - change the mode of the port to "access" mode -> switchport mode access
 - switchport port-security
+- show port-security
+- show port-security fa0/1
